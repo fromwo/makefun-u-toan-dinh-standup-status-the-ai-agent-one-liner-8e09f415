@@ -9,11 +9,13 @@ Python 3 standard library only. No network, no randomness, no clock.
 
 import os
 
-ENTRY = (
-    "Shipped: 3 PRs, 0 regressions. Working on: the flaky test that "
-    "only fails when I watch it. Blocked: my own confidence, "
-    "currently at 62% and falling."
-)
+# One line, three beats of a standup (shipped / working on / blocked),
+# joined with single spaces so the entry stays exactly one line.
+SHIPPED = "Shipped: 3 PRs, 0 regressions, 47 Slack reactions."
+WORKING_ON = "Working on: the flaky test that only fails when I watch it."
+BLOCKED = "Blocked: my own confidence, at 62% and dropping."
+
+ENTRY = " ".join((SHIPPED, WORKING_ON, BLOCKED))
 
 
 def main() -> None:
